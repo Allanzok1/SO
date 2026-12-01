@@ -66,7 +66,37 @@ O Windows 10 se destaca por ser leve, compatível com hardware mais antigo e fam
 
 **O Huawei LiteOS** é um sistema operacional de tempo real (RTOS) leve e descontinuado, desenvolvido pela Huawei para dispositivos da Internet das Coisas (IoT). Lançado oficialmente em 2015 e com código aberto sob licença BSD de 3 cláusulas, o sistema ficou conhecido pelo tamanho ultrarreduzido do kernel (na faixa de 6 KB a 10 KB), baixo consumo de energia e inicialização rápida.
 
+---
 
+## Tipos de Interfaces: Cli e Gui 
+
+**A Cli  (Interface de Linha de Comando)** é basicamente o modo "texto puro" de controlar o computador, sem nada visual para clicar. Você digita um código curto, aperta Enter, e o sistema executa a ordem na hora.
+
+**A GUI (Interface Gráfica do Usuário)** é basicamente a parte visual do computador onde você clica, arrasta e mexe nas coisas usando o mouse ou o dedo, sem precisar digitar códigos difíceis.
+ 
+## Diferença entre Cli e Gui
+ 
+A diferença principal é que a **GUI** usa desenhos e cliques para você mexer no computador, enquanto a **CLI** (Interface de Linha de Comando) usa apenas texto digitado em uma tela preta
+
+---
+
+## Linhas de Comando
+
+**PWD** verifica em que lugar você está no terminal linux 
+
+**MKDIR** cria uma nova pasta
+
+**LS** cita as paginas que ja existe no explorador de arquivos 
+
+**CD** entra na pagina que cita ao lado do codigo cd tipo "user$ cd Turmas"
+
+**CD ..** sai da ultima pagina que estava
+
+**TOUCH**
+
+**CAT**
+
+**ECHO**
 
 
 
