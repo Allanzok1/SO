@@ -25,7 +25,6 @@ Componente principal do sistema operacional. É primeira parte do SO a ser carre
 
 **Threads** é um fluxo de segundo plano.
 
----
 
 # Sistema Unix, principalmente Linux, Android e IOS 
 
@@ -80,8 +79,6 @@ A diferença principal é que a **GUI** usa desenhos e cliques para você mexer 
 
 ---
 
-## Linhas de Comando
-
 **PWD** verifica em que lugar você está no terminal linux 
 
 **MKDIR** cria uma nova pasta
@@ -92,11 +89,13 @@ A diferença principal é que a **GUI** usa desenhos e cliques para você mexer 
 
 **CD ..** sai da ultima pagina que estava
 
-**TOUCH**
+**TOUCH** cria arquivos vazio.
 
-**CAT**
+**CAT** exibe, junta e cria arquivos de texto diretamente do terminal.
 
-**ECHO**
+**ECHO** exibe texto, valores de variáveis e mensagens no terminal ou redireciona isso para arquivos. 
+
+---
 
 
 
